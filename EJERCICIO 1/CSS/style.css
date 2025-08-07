@@ -1,0 +1,31 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.miTabla{
+     border-collapse: collapse;
+    table-layout: fixed;
+    width: 100%;
+}
+
+.miTabla thead{
+    background-color:aqua;
+    font-size: 22px;
+}
+
+.miTabla th{
+    border: 2px solid black;
+    padding: 15px;
+}
+
+.miTabla td{
+    background-color: aquamarine;
+    border: 2px solid black;
+    font-size: 20px;
+    padding: 15px;
+}
+
+.totals{
+    font-size: 22px;
+}
