@@ -7,26 +7,28 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div>
-        <div class="client_data">
-           <label for="name">Nombre: </label>
-            <input type="text" class="name">
-            <label for="nit">NIT:</label>
-            <input type="text" class="nit">
-            <label for="recipe">No. Factura</label>
-            <input type="text" class="recipe">
-        </div>
+    <div class="fact_data">
         <div>
-            <label for="direction">Direccion:</label>
-            <input type="text" class="direction">
-            <label for="date">Fecha: </label>
-            <input type="date" class="date">
+            <div class="client_data">
+                <label for="name">Nombre: </label>
+                <input type="text" class="name">
+                <label for="nit">NIT:</label>
+                <input type="text" class="nit">
+                <label for="recipe">No. Factura</label>
+                <input type="text" class="recipe">
+            </div>
+            <div class="facturacion">
+                <label for="direction">Direccion:</label>
+                <input type="text" class="direction">
+                <label for="date">Fecha: </label>
+                <input type="date" class="date">
+            </div>
         </div>
     </div>
-    <div class="">
+    <div class="products">
         <div>
             <label for="descript">Descripcion: </label>
-            <select name="descript" id="descript">
+            <select name="descript" class="descript">
                 <option value="tomate">Tomate</option>
                 <option value=manzana">Manzana</option>
                 <option value="elote">Elote</option>
@@ -39,7 +41,16 @@
             <input type="text" class="total">
         </div>
     </div>
-    <div></div>
+    <div class="product_table">
+        <table class="products_list">
+            <thead>
+                <th>Descripcion</th>
+                <th>Cantidad</th>
+                <th>P. Unitario</th>
+                <th>P. Total</th>
+            </thead>
+        </table>
+    </div>
 </body>
 <script src="js/index.js"></script>
 </html>
