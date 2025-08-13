@@ -1,5 +1,8 @@
+//La funcion de abajo permite acceder a la informacion de etiquetas especificas usando el nombre de la etiqueta o usando el id, para el id se usa #nombre_id
+//document.querySelectorAll("#nombre_id nombre_etiqueta")
 const filas = document.querySelectorAll("#tabla tbody tr");
 
+//Declaracion de una funcion
 function calcularTotal() {
   let granTotal = 0;
   
